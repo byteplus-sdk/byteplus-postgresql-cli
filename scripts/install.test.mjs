@@ -37,6 +37,13 @@ test("installer syncs the bundled Skill to the Trae/Codex skill directory", () =
   assert.match(installer, /fs\.rmSync\(installedSkillPath\(\), \{ recursive: true, force: true \}\)/);
 });
 
+test("installer does not invoke external Skill removal or target other products", () => {
+  const installer = fs.readFileSync(path.join(root, "bin", "install.js"), "utf8");
+  assert.doesNotMatch(installer, /\bnpx\b|LEGACY_SKILL_NAMES|removeLegacySkills/);
+  assert.doesNotMatch(installer, /bytedcloud|bytecloud|byted-postgresql|byted-supabase|byteplus-supabase/);
+  assert.match(installer, /const skillName = "byteplus-postgresql";/);
+});
+
 test("npm package includes the provider-aware skill", () => {
   const skill = fs.readFileSync(path.join(root, "skills", "byteplus-postgresql", "SKILL.md"), "utf8");
   assert.match(skill, /name: byteplus-postgresql/);
