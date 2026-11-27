@@ -1,0 +1,24 @@
+# Compiled Go binaries
+/bin/byted-postgresql-cli
+.env
+test.md
+supabase/
+.DS_Store
+.tmp/
+tmp_*
+/docs/
+/scripts/smoke-test.sh
+/bin/bpc
+/bin/bytedance-postgresql-cli
+/genparams
+/tools/genparams/genparams
+
+# Cross-platform release artifacts
+/dist/
+
+# Test output
+/test-results/
+/out-logs/
+
+# Node
+/node_modules/

@@ -1,0 +1,46 @@
+{
+  "name": "@byteplus-postgresql/cli",
+  "version": "0.0.0",
+  "description": "Manage BytePlus AIDAP PostgreSQL workspaces, branches, computes, databases, roles, endpoints, and database access.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/byteplus-sdk/byteplus-postgresql-cli.git"
+  },
+  "homepage": "https://github.com/byteplus-sdk/byteplus-postgresql-cli",
+  "bugs": {
+    "url": "https://github.com/byteplus-sdk/byteplus-postgresql-cli/issues"
+  },
+  "license": "MIT",
+  "author": "BytePlus",
+  "type": "module",
+  "engines": {
+    "npm": ">=8"
+  },
+  "files": [
+    "bin/cli.js",
+    "bin/install.js",
+    "bin/paths.js",
+    "skills/"
+  ],
+  "scripts": {
+    "release": "npm run release:publish",
+    "release:assemble": "node scripts/release-assemble.mjs",
+    "release:assemble:dry": "node scripts/release-assemble.mjs",
+    "release:publish": "node scripts/release-publish.mjs",
+    "release:dry": "npm run release:assemble:dry",
+    "test:npm": "node --test scripts/install.test.mjs scripts/release.test.mjs",
+    "test:clean-clone": "node --test scripts/clean-clone-install.test.mjs",
+    "test:launcher-smoke": "node --test scripts/launcher-smoke.test.mjs"
+  },
+  "bin": {
+    "byteplus-postgresql-cli": "bin/cli.js"
+  },
+  "optionalDependencies": {
+    "@byteplus-postgresql/cli-darwin-x64": "0.0.0",
+    "@byteplus-postgresql/cli-darwin-arm64": "0.0.0",
+    "@byteplus-postgresql/cli-linux-x64": "0.0.0",
+    "@byteplus-postgresql/cli-linux-arm64": "0.0.0",
+    "@byteplus-postgresql/cli-win32-x64": "0.0.0",
+    "@byteplus-postgresql/cli-win32-arm64": "0.0.0"
+  }
+}

@@ -1,0 +1,1646 @@
+{
+  "version": 1,
+  "engines": [
+    "PostgreSQL"
+  ],
+  "commands": [
+    {
+      "path": "branches",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "branches children",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches create",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches default",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches delete",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "destructive",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": true,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches diff",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches get",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches restart",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches restorable",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches restore",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches restore-window",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches set-default",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "branches update",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "computes",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "computes create",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "computes delete",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "destructive",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": true,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "computes enable-ap",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "computes get",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "computes list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "computes restart",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "computes update",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "config",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "config status",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "configure",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "configure delete",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "destructive",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": true,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "configure get",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "configure list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "configure profile",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "configure region",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "configure set",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "connection-string",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "optional",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "databases",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "databases create",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "databases delete",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "destructive",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": true,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "databases list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "db",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "db advisors",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "db dump",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "db pull",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "db query",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "endpoints",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "endpoints list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "optional",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "inspect db",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db bloat",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db blocking",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db calls",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db db-stats",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db index-stats",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db locks",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db long-running-queries",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db outliers",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db replication-slots",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db role-stats",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db table-stats",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db traffic-profile",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "inspect db vacuum-stats",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "login",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "logout",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "mcp",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "mcp serve",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "network",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "network get",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "network subnets",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "network subnets list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "network update",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "required",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "network vpcs",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "network vpcs list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "optional"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "operations",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "operations list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "none",
+        "workspace": "optional"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "projects",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "projects list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "psql",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "data",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "roles",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "roles create",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "roles delete",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "destructive",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": true,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "roles list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "roles reset-password",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "optional",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "schema-diff",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "schema-diff download",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "schema-diff result",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "schema-diff status",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "status",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "tags",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "tags add",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "tags list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "tags remove",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "update",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "version",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "local",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces",
+      "kind": "group",
+      "engines": [
+        "PostgreSQL"
+      ]
+    },
+    {
+      "path": "workspaces compute-settings",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces create",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces delete",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "destructive",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "none",
+        "workspace": "required"
+      },
+      "requires_confirmation": true,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces deletion-protection",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces get",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces list",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces overview",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "readonly",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "none"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces rename",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces settings",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces start",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    },
+    {
+      "path": "workspaces stop",
+      "kind": "command",
+      "engines": [
+        "PostgreSQL"
+      ],
+      "plane": "control",
+      "mutation": "write-capable",
+      "resources": {
+        "branch": "none",
+        "compute": "none",
+        "project": "optional",
+        "workspace": "required"
+      },
+      "requires_confirmation": false,
+      "standalone": true,
+      "companion": false
+    }
+  ]
+}
